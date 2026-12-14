@@ -1,0 +1,3 @@
+set pcname PC-SEDE-ADM
+sleep 41
+ip dhcp

@@ -1,0 +1,3 @@
+set pcname PC-SEDE-OPS
+sleep 50
+ip dhcp

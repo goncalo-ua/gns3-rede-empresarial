@@ -1,0 +1,3 @@
+set pcname PC-A-OPS
+sleep 44
+ip dhcp

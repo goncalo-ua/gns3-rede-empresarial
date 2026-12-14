@@ -1,0 +1,3 @@
+set pcname PC-EXTERNO
+sleep 32
+ip dhcp

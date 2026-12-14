@@ -1,0 +1,3 @@
+set pcname PC-A-ADM
+sleep 35
+ip dhcp
